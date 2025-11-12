@@ -1,0 +1,14 @@
+# Віртуальне оточення (ваше ім'я папки)
+ssapegass/
+ssapegass_new/
+.venv/
+venv/
+
+# Кеш та компіляція Python
+__pycache__/
+*.pyc
+
+# Логи та тимчасові файли IDE/ОС
+.DS_Store
+.vscode/
+Thumbs.db
